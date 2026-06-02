@@ -1,0 +1,6 @@
+order_id,customer_name,email,product,amount,order_date
+1001,Alice Brown,alice@email.com,Laptop,999.99,2024-01-15
+1002,Bob Smith,,Phone,499.99,2024-01-16
+1003,Alice Brown,alice@email.com,Laptop,999.99,2024-01-15
+1004,,carol@email.com,Tablet,,2024-01-17
+1005,Dave Wilson,invalid-email,Watch,199.99,
